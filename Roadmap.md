@@ -24,6 +24,7 @@ Not in any particular order:
 - Codecs:
   - BZ2
   - LZW
+  - Polynomial + Residual
 - Filters:
   - FIR
   - IIR
