@@ -3,7 +3,6 @@
 Not in any particular order:
 
 - General:
-  - Add Bazel build files
   - Add gunit tests
   - Add benchmarks
   - Consider splitting up documentation
