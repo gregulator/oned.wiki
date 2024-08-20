@@ -20,6 +20,7 @@ Not in any particular order:
   - Flatbuffers
   - Protobufs
   - ROS Bag
+  - MCAP
 - Codecs:
   - BZ2
   - LZW
